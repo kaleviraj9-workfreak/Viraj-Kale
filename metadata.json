@@ -1,0 +1,6 @@
+{
+  "name": "Hotel Sahyadri",
+  "description": "Warm hospitality in the heart of the Sahyadri hills — hillside stays for groups of 2 to 6, transparent nightly tariffs, direct stay estimator, and location guide in Ghodegaon.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

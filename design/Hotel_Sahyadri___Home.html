@@ -1,0 +1,829 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hotel Sahyadri — Hillside Stays for Two</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="c3b626366cef03d0===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#D98A2B',
+        'success': '#1F6A52',
+        'light-primary': '#69161D',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#882D32',
+        'light-on-primary-container': '#FFA6A5',
+        'light-secondary': '#8A5100',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FEA948',
+        'light-on-secondary-container': '#6F4000',
+        'light-tertiary': '#003E2D',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#005841',
+        'light-on-tertiary-container': '#84CCAF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FDF9F3',
+        'light-on-background': '#1C1C18',
+        'light-surface': '#FDF9F3',
+        'light-surface-dim': '#DDDAD4',
+        'light-surface-bright': '#FDF9F3',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F7F3ED',
+        'light-surface-container': '#F1EDE7',
+        'light-surface-container-high': '#EBE8E2',
+        'light-surface-container-highest': '#E6E2DC',
+        'light-on-surface': '#1C1C18',
+        'light-surface-variant': '#F9DCDB',
+        'light-on-surface-variant': '#564242',
+        'light-outline': '#897271',
+        'light-outline-variant': '#DCC0BF',
+        'light-inverse-surface': '#31302D',
+        'light-inverse-on-surface': '#F4F0EA',
+        'light-inverse-primary': '#FFB3B2',
+        'dark-primary': '#FFB3B2',
+        'dark-on-primary': '#611018',
+        'dark-primary-container': '#882D32',
+        'dark-on-primary-container': '#FFA6A5',
+        'dark-secondary': '#FFB86E',
+        'dark-on-secondary': '#492900',
+        'dark-secondary-container': '#CC7F20',
+        'dark-on-secondary-container': '#0C0400',
+        'dark-tertiary': '#8DD5B7',
+        'dark-on-tertiary': '#003828',
+        'dark-tertiary-container': '#005841',
+        'dark-on-tertiary-container': '#84CCAF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#141310',
+        'dark-on-background': '#E6E2DC',
+        'dark-surface': '#141310',
+        'dark-surface-dim': '#141310',
+        'dark-surface-bright': '#3A3935',
+        'dark-surface-container-lowest': '#0F0E0B',
+        'dark-surface-container-low': '#1C1C18',
+        'dark-surface-container': '#20201C',
+        'dark-surface-container-high': '#2B2A26',
+        'dark-surface-container-highest': '#363531',
+        'dark-on-surface': '#E6E2DC',
+        'dark-surface-variant': '#564242',
+        'dark-on-surface-variant': '#DCC0BF',
+        'dark-outline': '#A48B8A',
+        'dark-outline-variant': '#564242',
+        'dark-inverse-surface': '#E6E2DC',
+        'dark-inverse-on-surface': '#31302D',
+        'dark-inverse-primary': '#9F3E42',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '48px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['30px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'mono-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '300ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-primary selection:text-light-on-primary">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Top Site Navigation -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-gutter-md flex items-center justify-between gap-gutter-lg">
+        <a href="#top" class="flex items-center gap-gutter-sm group">
+          <span class="w-9 h-9 rounded bg-light-primary text-light-on-primary inline-flex items-center justify-center">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">landscape</span>
+          </span>
+          <div class="flex flex-col">
+            <span class="font-headline text-title-lg text-light-on-surface leading-none" data-design-text-token="title-lg">Hotel Sahyadri</span>
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Western Ghats Retreat</span>
+          </div>
+        </a>
+
+        <nav aria-label="Primary" class="hidden md:flex items-center gap-gutter-xl">
+          <a href="#rooms" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Rooms &amp; Rates</span>
+          </a>
+          <a href="#hospitality" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Hospitality</span>
+          </a>
+          <a href="#location" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Location</span>
+          </a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <!-- COMPONENT: button-with-icon -->
+          <a href="#reserve" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-xs md:gap-gutter-sm px-3 md:px-gutter-lg py-2.5 rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change shrink-0">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">calendar_month</span>
+            <span data-design-text-token="label-lg">Book Now</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- Asymmetric Editorial Hero Section -->
+      <section class="max-w-7xl mx-auto px-gutter-md md:px-page-margin pt-gutter-xl pb-section">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+
+          <!-- Left Editorial Column -->
+          <div class="lg:col-span-6 flex flex-col gap-gutter-lg">
+            <div class="flex flex-wrap items-center gap-gutter-sm">
+              <!-- COMPONENT: chip-with-icon -->
+              <span data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" class="inline-flex items-center gap-gutter-xs px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">
+                <span class="material-symbols-outlined text-[15px]" aria-hidden="true">group</span>
+                <span data-design-text-token="label-sm">Rooms for 2–4 Guests · Open Year-Round</span>
+              </span>
+            </div>
+
+            <!-- COMPONENT: typography-display -->
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance">
+              Warm hospitality in the heart of the Sahyadri hills
+            </h1>
+
+            <!-- COMPONENT: typography-body -->
+            <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">
+              A peaceful hillside basecamp designed for groups of two to four. Return from misty ridge trails to spotless VIP Non-AC and AC rooms, home-cooked meals, and honest nightly rates.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+              <!-- COMPONENT: button-with-icon -->
+              <a href="tel:+919403162333" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change shadow-sm">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">call</span>
+                <span data-design-text-token="label-lg">Call to Book</span>
+              </a>
+
+              <!-- COMPONENT: button-secondary -->
+              <a href="#rooms" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-light-surface-container-lowest text-light-primary border border-light-outline-variant font-label text-label-lg hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg">Explore Group Rooms</span>
+              </a>
+            </div>
+
+            <!-- Key At-a-Glance Figures -->
+            <div class="grid grid-cols-3 gap-gutter-md pt-gutter-lg border-t border-light-outline-variant">
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-headline text-headline-md text-light-primary tabular-nums" data-design-text-token="headline-md">₹1,700</span>
+                <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">VIP Non-AC start</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-headline text-headline-md text-light-primary tabular-nums" data-design-text-token="headline-md">₹2,000</span>
+                <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">VIP AC start</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-headline text-headline-md text-light-primary tabular-nums" data-design-text-token="headline-md">2–4 Guests</span>
+                <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Flexible occupancy</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Property & Location Card -->
+          <div class="lg:col-span-6">
+            <div class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant shadow-sm p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-lg">
+              <div class="flex items-start justify-between gap-gutter-md">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-sm uppercase tracking-wider text-light-secondary" data-design-text-token="label-sm">Ghodegaon · Bhimashankar Road</span>
+                  <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Hotel Sahyadri, Ghodegaon</h2>
+                </div>
+                <span class="inline-flex items-center gap-gutter-xs px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm shrink-0">
+                  <span class="material-symbols-outlined text-[15px]" aria-hidden="true">star</span>
+                  <span data-design-text-token="label-sm">4.0 · 279+ Reviews</span>
+                </span>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md py-gutter-md border-y border-light-outline-variant">
+                <div class="flex items-start gap-gutter-sm">
+                  <span class="material-symbols-outlined text-[20px] text-light-primary mt-0.5" aria-hidden="true">location_on</span>
+                  <div class="flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">Address</span>
+                    <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Bhimashankar - Manchar Rd, Dhondmal Shindewadi, Ghodegaon 412408</span>
+                  </div>
+                </div>
+                <div class="flex items-start gap-gutter-sm">
+                  <span class="material-symbols-outlined text-[20px] text-light-primary mt-0.5" aria-hidden="true">call</span>
+                  <div class="flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">Front Desk</span>
+                    <span class="font-body text-body-md text-light-on-surface-variant tabular-nums" data-design-text-token="body-md">+91 94031 62333</span>
+                    <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Check-in 12:00 PM · Check-out 10:00 AM</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+                <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                  Convenient stopover on the Bhimashankar – Manchar route.
+                </span>
+                <a href="#location" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:text-light-primary-container">
+                  <span data-design-text-token="label-lg">View Interactive Map</span>
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_downward</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Group Rooms & Pricing Grid (2–6 Guests) -->
+      <section id="rooms" class="bg-light-surface-container-low border-y border-light-outline-variant py-section">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin flex flex-col gap-gutter-xl">
+
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm max-w-2xl">
+              <span class="font-label text-label-sm uppercase tracking-wider text-light-secondary" data-design-text-token="label-sm">Transparent Nightly Tariffs</span>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+                Rooms crafted for groups of 2 to 6
+              </h2>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Choose from budget 4- and 6-person group rooms or spacious VIP Non-AC and AC stays. Every room includes fresh cotton linens, 24-hour hot water, and fiber Wi-Fi.
+              </p>
+            </div>
+
+            <div class="flex items-center gap-gutter-sm">
+              <span class="inline-flex items-center gap-gutter-xs px-3 py-1.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant font-label text-label-sm text-light-on-surface">
+                <span class="material-symbols-outlined text-[16px] text-light-primary" aria-hidden="true">group</span>
+                <span data-design-text-token="label-sm">Group Occupancy (2–6 Adults)</span>
+              </span>
+            </div>
+          </div>
+
+          <!-- 4-Category Pricing Grid (2x2 on desktop) -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+
+            <!-- Category 0: Budget Group Room (4-Person & 6-Person) -->
+            <!-- COMPONENT: card-action -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full rounded-md bg-light-surface-container-lowest border border-light-outline-variant shadow-sm overflow-hidden flex flex-col justify-between">
+              <div class="p-gutter-lg flex flex-col gap-gutter-md">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span class="inline-flex items-center gap-gutter-xs px-3 py-1 rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant font-label text-label-sm">
+                    <span class="material-symbols-outlined text-[15px] text-light-secondary" aria-hidden="true">savings</span>
+                    <span data-design-text-token="label-sm">Budget · 4 or 6 Guests</span>
+                  </span>
+                </div>
+
+                <header class="flex flex-col gap-gutter-xs">
+                  <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Budget Group Room</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                    Practical, spotless multi-bed accommodation ideal for trekking groups, friends, and families on a budget.
+                  </p>
+                </header>
+
+                <div class="grid grid-cols-2 gap-gutter-md py-gutter-sm border-y border-light-outline-variant">
+                  <div class="flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">4-Person Room</span>
+                    <div class="flex items-center gap-gutter-xs">
+                      <span class="font-headline text-headline-md text-light-primary tabular-nums" data-design-text-token="headline-md">₹1,600</span>
+                      <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">/ night</span>
+                    </div>
+                  </div>
+                  <div class="flex flex-col gap-gutter-xs pl-gutter-md border-l border-light-outline-variant">
+                    <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">6-Person Room</span>
+                    <div class="flex items-center gap-gutter-xs">
+                      <span class="font-headline text-headline-md text-light-primary tabular-nums" data-design-text-token="headline-md">₹2,400</span>
+                      <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">/ night</span>
+                    </div>
+                  </div>
+                </div>
+
+                <ul class="flex flex-col gap-gutter-sm">
+                  <li class="flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface">
+                    <span class="material-symbols-outlined text-[18px] text-light-primary" aria-hidden="true">check_circle</span>
+                    <span data-design-text-token="body-md">Dedicated 4-bed or 6-bed room configuration</span>
+                  </li>
+                  <li class="flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface">
+                    <span class="material-symbols-outlined text-[18px] text-light-primary" aria-hidden="true">check_circle</span>
+                    <span data-design-text-token="body-md">Ceiling fans, cross-ventilation &amp; clean linens</span>
+                  </li>
+                  <li class="flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface">
+                    <span class="material-symbols-outlined text-[18px] text-light-primary" aria-hidden="true">check_circle</span>
+                    <span data-design-text-token="body-md">Attached bath with 24/7 hot water</span>
+                  </li>
+                  <li class="flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface">
+                    <span class="material-symbols-outlined text-[18px] text-light-primary" aria-hidden="true">check_circle</span>
+                    <span data-design-text-token="body-md">Complimentary Wi-Fi &amp; group parking</span>
+                  </li>
+                </ul>
+              </div>
+
+              <footer class="p-gutter-lg pt-0 grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm">
+                <button type="button" data-select-room="Budget Group Room (4 Guests)" data-rate="1600" data-guests="4" class="w-full inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-3 rounded bg-light-surface-container-low text-light-primary border border-light-outline-variant font-label text-label-lg hover:bg-light-primary hover:text-light-on-primary hover:border-light-primary transition-colors duration-state-change ease-state-change cursor-pointer">
+                  <span data-design-text-token="label-lg">Reserve 4-Person</span>
+                </button>
+                <button type="button" data-select-room="Budget Group Room (6 Guests)" data-rate="2400" data-guests="6" class="w-full inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-3 rounded bg-light-surface-container-low text-light-primary border border-light-outline-variant font-label text-label-lg hover:bg-light-primary hover:text-light-on-primary hover:border-light-primary transition-colors duration-state-change ease-state-change cursor-pointer">
+                  <span data-design-text-token="label-lg">Reserve 6-Person</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Tier 1: VIP Non-AC Room -->
+            <!-- COMPONENT: card-action -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full rounded-md bg-light-surface-container-lowest border border-light-outline-variant shadow-sm overflow-hidden flex flex-col justify-between">
+              <div class="p-gutter-lg flex flex-col gap-gutter-md">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span class="inline-flex items-center gap-gutter-xs px-3 py-1 rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant font-label text-label-sm">
+                    <span class="material-symbols-outlined text-[15px] text-light-secondary" aria-hidden="true">air</span>
+                    <span data-design-text-token="label-sm">Non-AC · 2–4 Guests</span>
+                  </span>
+                </div>
+
+                <header class="flex flex-col gap-gutter-xs">
+                    <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">VIP Non-AC Room</h3>
+                    <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                      Naturally cross-ventilated corner room with a ceiling fan and hill-breeze balcony.
+                    </p>
+                  </header>
+
+                  <div class="flex flex-col gap-gutter-xs py-gutter-sm border-y border-light-outline-variant">
+                    <div class="flex items-center gap-gutter-sm">
+                      <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">2 Guests</span>
+                      <span class="font-headline text-headline-md text-light-primary tabular-nums" data-design-text-token="headline-md">₹1,700</span>
+                      <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">/ night</span>
+                    </div>
+                    <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">
+                      3 Guests: ₹1,950 · 4 Guests: ₹2,200 / night
+                    </span>
+                  </div>
+
+                  <ul class="flex flex-col gap-gutter-sm">
+                    <li class="flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface">
+                      <span class="material-symbols-outlined text-[18px] text-light-primary" aria-hidden="true">check_circle</span>
+                      <span data-design-text-token="body-md">Sleeps 2–4 guests (King + extra bedding)</span>
+                    </li>
+                    <li class="flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface">
+                      <span class="material-symbols-outlined text-[18px] text-light-primary" aria-hidden="true">check_circle</span>
+                      <span data-design-text-token="body-md">Louvered windows &amp; ceiling fan</span>
+                    </li>
+                    <li class="flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface">
+                      <span class="material-symbols-outlined text-[18px] text-light-primary" aria-hidden="true">check_circle</span>
+                      <span data-design-text-token="body-md">Private sit-out &amp; 24/7 hot water</span>
+                    </li>
+                    <li class="flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface">
+                      <span class="material-symbols-outlined text-[18px] text-light-primary" aria-hidden="true">check_circle</span>
+                      <span data-design-text-token="body-md">Complimentary Wi-Fi &amp; parking</span>
+                    </li>
+                  </ul>
+              </div>
+
+              <footer class="p-gutter-lg pt-0">
+                <button type="button" data-select-room="VIP Non-AC Room" data-rate="1700" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-light-surface-container-low text-light-primary border border-light-outline-variant font-label text-label-lg hover:bg-light-primary hover:text-light-on-primary hover:border-light-primary transition-colors duration-state-change ease-state-change cursor-pointer">
+                  <span data-design-text-token="label-lg">Reserve VIP Non-AC</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Tier 2: VIP AC Room (Featured) -->
+            <!-- COMPONENT: card-action -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full rounded-md bg-light-surface-container-lowest border-2 border-light-primary shadow-md overflow-hidden flex flex-col justify-between">
+              <div class="p-gutter-lg flex flex-col gap-gutter-md">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span class="inline-flex items-center gap-gutter-xs px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">
+                    <span class="material-symbols-outlined text-[15px]" aria-hidden="true">ac_unit</span>
+                    <span data-design-text-token="label-sm">Most Popular · AC · 2–4 Guests</span>
+                  </span>
+                </div>
+
+                <header class="flex flex-col gap-gutter-xs">
+                    <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">VIP AC Room</h3>
+                    <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                      Climate-controlled comfort with warm timber interiors, ideal after sunny afternoon treks.
+                    </p>
+                  </header>
+
+                  <div class="flex flex-col gap-gutter-xs py-gutter-sm border-y border-light-outline-variant">
+                    <div class="flex items-center gap-gutter-sm">
+                      <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">2 Guests</span>
+                      <span class="font-headline text-headline-md text-light-primary tabular-nums" data-design-text-token="headline-md">₹2,000</span>
+                      <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">/ night</span>
+                    </div>
+                    <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">
+                      3 Guests: ₹2,300 · 4 Guests: ₹2,600 / night
+                    </span>
+                  </div>
+
+                  <ul class="flex flex-col gap-gutter-sm">
+                    <li class="flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface">
+                      <span class="material-symbols-outlined text-[18px] text-light-primary" aria-hidden="true">check_circle</span>
+                      <span data-design-text-token="body-md">Sleeps 2–4 guests (Plush King + extra bed)</span>
+                    </li>
+                    <li class="flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface">
+                      <span class="material-symbols-outlined text-[18px] text-light-primary" aria-hidden="true">check_circle</span>
+                      <span data-design-text-token="body-md">Whisper-quiet split air conditioning</span>
+                    </li>
+                    <li class="flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface">
+                      <span class="material-symbols-outlined text-[18px] text-light-primary" aria-hidden="true">check_circle</span>
+                      <span data-design-text-token="body-md">Morning masala chai &amp; kettle service</span>
+                    </li>
+                    <li class="flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface">
+                      <span class="material-symbols-outlined text-[18px] text-light-primary" aria-hidden="true">check_circle</span>
+                      <span data-design-text-token="body-md">Garden view &amp; 24/7 hot water</span>
+                    </li>
+                  </ul>
+              </div>
+
+              <footer class="p-gutter-lg pt-0">
+                <button type="button" data-select-room="VIP AC Room" data-rate="2000" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change ease-state-change cursor-pointer">
+                  <span data-design-text-token="label-lg">Reserve VIP AC</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Tier 3: Sahyadri Deluxe AC Suite -->
+            <!-- COMPONENT: card-action -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full rounded-md bg-light-surface-container-lowest border border-light-outline-variant shadow-sm overflow-hidden flex flex-col justify-between">
+              <div class="p-gutter-lg flex flex-col gap-gutter-md">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span class="inline-flex items-center gap-gutter-xs px-3 py-1 rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant font-label text-label-sm">
+                    <span class="material-symbols-outlined text-[15px] text-light-secondary" aria-hidden="true">balcony</span>
+                    <span data-design-text-token="label-sm">AC Suite · 2–4 Guests</span>
+                  </span>
+                </div>
+
+                <header class="flex flex-col gap-gutter-xs">
+                    <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Sahyadri Deluxe Suite</h3>
+                    <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                      Extra lounge space and a private valley-facing terrace for unhurried weekend stays.
+                    </p>
+                  </header>
+
+                  <div class="flex flex-col gap-gutter-xs py-gutter-sm border-y border-light-outline-variant">
+                    <div class="flex items-center gap-gutter-sm">
+                      <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">2 Guests</span>
+                      <span class="font-headline text-headline-md text-light-primary tabular-nums" data-design-text-token="headline-md">₹2,600</span>
+                      <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">/ night</span>
+                    </div>
+                    <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">
+                      3 Guests: ₹3,000 · 4 Guests: ₹3,400 / night
+                    </span>
+                  </div>
+
+                  <ul class="flex flex-col gap-gutter-sm">
+                    <li class="flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface">
+                      <span class="material-symbols-outlined text-[18px] text-light-primary" aria-hidden="true">check_circle</span>
+                      <span data-design-text-token="body-md">Sleeps 2–4 guests (King + sofa-cum-bed)</span>
+                    </li>
+                    <li class="flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface">
+                      <span class="material-symbols-outlined text-[18px] text-light-primary" aria-hidden="true">check_circle</span>
+                      <span data-design-text-token="body-md">Split AC &amp; panoramic ridge balcony</span>
+                    </li>
+                    <li class="flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface">
+                      <span class="material-symbols-outlined text-[18px] text-light-primary" aria-hidden="true">check_circle</span>
+                      <span data-design-text-token="body-md">Complimentary breakfast for all guests</span>
+                    </li>
+                    <li class="flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface">
+                      <span class="material-symbols-outlined text-[18px] text-light-primary" aria-hidden="true">check_circle</span>
+                      <span data-design-text-token="body-md">Priority late check-out on request</span>
+                    </li>
+                  </ul>
+              </div>
+
+              <footer class="p-gutter-lg pt-0">
+                <button type="button" data-select-room="Sahyadri Deluxe Suite" data-rate="2600" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-light-surface-container-low text-light-primary border border-light-outline-variant font-label text-label-lg hover:bg-light-primary hover:text-light-on-primary hover:border-light-primary transition-colors duration-state-change ease-state-change cursor-pointer">
+                  <span data-design-text-token="label-lg">Reserve Deluxe Suite</span>
+                </button>
+              </footer>
+            </article>
+
+          </div>
+
+          <!-- Interactive Direct Stay Estimator & Quick Request -->
+          <div id="reserve" class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant shadow-sm p-gutter-lg md:p-gutter-xl">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-center">
+              <div class="lg:col-span-4 flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-sm uppercase tracking-wider text-light-secondary" data-design-text-token="label-sm">Direct Desk Reservation</span>
+                <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Estimate your group stay</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Select a room, group size (2–6 guests), and nights. Pay directly at the front desk upon arrival.
+                </p>
+              </div>
+
+              <form id="stay-estimator-form" class="lg:col-span-8 grid grid-cols-1 sm:grid-cols-5 gap-gutter-md items-end">
+                <label class="flex flex-col gap-gutter-xs sm:col-span-2">
+                  <span class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">Selected Room</span>
+                  <select id="room-select" class="rounded border border-light-outline-variant bg-light-surface px-3 py-2.5 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-light-primary">
+                    <option value="1600" data-extra="0" data-fixed-guests="4">Budget Group Room (4 Guests) — ₹1,600</option>
+                    <option value="2400" data-extra="0" data-fixed-guests="6">Budget Group Room (6 Guests) — ₹2,400</option>
+                    <option value="1700" data-extra="250">VIP Non-AC Room — ₹1,700+</option>
+                    <option value="2000" data-extra="300" selected>VIP AC Room — ₹2,000+</option>
+                    <option value="2600" data-extra="400">Sahyadri Deluxe Suite — ₹2,600+</option>
+                  </select>
+                </label>
+
+                <label class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">Guests</span>
+                  <select id="guests-select" class="rounded border border-light-outline-variant bg-light-surface px-3 py-2.5 font-body text-body-md text-light-on-surface tabular-nums focus:border-light-primary focus:ring-light-primary">
+                    <option value="2" selected>2 Guests</option>
+                    <option value="3">3 Guests</option>
+                    <option value="4">4 Guests</option>
+                    <option value="6">6 Guests</option>
+                  </select>
+                </label>
+
+                <label class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">Nights</span>
+                  <select id="nights-select" class="rounded border border-light-outline-variant bg-light-surface px-3 py-2.5 font-body text-body-md text-light-on-surface tabular-nums focus:border-light-primary focus:ring-light-primary">
+                    <option value="1">1 Night</option>
+                    <option value="2" selected>2 Nights</option>
+                    <option value="3">3 Nights</option>
+                    <option value="4">4 Nights</option>
+                  </select>
+                </label>
+
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Estimated Total</span>
+                  <div class="flex items-center justify-between gap-gutter-sm px-3 py-2 rounded bg-light-surface-container-low border border-light-outline-variant">
+                    <span id="estimated-total" class="font-headline text-title-lg text-light-primary tabular-nums" data-design-text-token="title-lg">₹4,000</span>
+                    <button type="submit" class="font-label text-label-sm text-light-primary underline hover:text-light-primary-container cursor-pointer">
+                      Hold
+                    </button>
+                  </div>
+                </div>
+              </form>
+            </div>
+            <p id="hold-confirmation" hidden class="mt-gutter-md pt-gutter-md border-t border-light-outline-variant font-body text-body-md text-success flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">verified</span>
+              <span id="hold-confirmation-text" data-design-text-token="body-md"></span>
+            </p>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Hospitality & Trailhead Basecamp Section -->
+      <section id="hospitality" class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-section">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+          <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+            <span class="font-label text-label-sm uppercase tracking-wider text-light-secondary" data-design-text-token="label-sm">Sahyadri Hospitality</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+              Thoughtful comforts after every trail
+            </h2>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Whether you are arriving for a weekend trek or a quiet hillside reset, our small team keeps the essentials effortless from early morning tea to late-evening dinner.
+            </p>
+          </div>
+
+          <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-gutter-lg">
+            <!-- COMPONENT: card-elevated -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant shadow-sm p-gutter-lg flex flex-col gap-gutter-sm">
+              <header class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-[22px] text-light-primary" aria-hidden="true">restaurant</span>
+                <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Home-Style Dining</h3>
+              </header>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                Freshly prepared Maharashtrian thalis, hot breakfast from 7:30 AM, and evening chai on the verandah.
+              </p>
+            </article>
+
+            <!-- COMPONENT: card-elevated -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant shadow-sm p-gutter-lg flex flex-col gap-gutter-sm">
+              <header class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-[22px] text-light-primary" aria-hidden="true">hiking</span>
+                <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Trailhead Guidance</h3>
+              </header>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                Local route tips, early-morning packable snacks, and secure parking while you explore nearby forts.
+              </p>
+            </article>
+
+            <!-- COMPONENT: card-elevated -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant shadow-sm p-gutter-lg flex flex-col gap-gutter-sm">
+              <header class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-[22px] text-light-primary" aria-hidden="true">water_drop</span>
+                <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">24/7 Hot Water</h3>
+              </header>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                Solar-heated and backup hot water available around the clock in all VIP Non-AC and AC rooms.
+              </p>
+            </article>
+
+            <!-- COMPONENT: card-elevated -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant shadow-sm p-gutter-lg flex flex-col gap-gutter-sm">
+              <header class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-[22px] text-light-primary" aria-hidden="true">wifi</span>
+                <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Reliable Fiber Wi-Fi</h3>
+              </header>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                Dedicated hillside fiber connectivity in every room so you can check maps or share photos effortlessly.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Interactive Location & Google Maps Section -->
+      <section id="location" class="bg-light-surface-container-low border-t border-light-outline-variant py-section">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+            <span class="font-label text-label-sm uppercase tracking-wider text-light-secondary" data-design-text-token="label-sm">Find Us in Ghodegaon</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+              On Bhimashankar – Manchar Road
+            </h2>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Located in Dhondmal Shindewadi, Ghodegaon, with easy road access for travelers heading toward Bhimashankar and Manchar.
+            </p>
+
+            <div class="flex flex-col gap-gutter-sm pt-gutter-xs">
+              <div class="flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-[20px] text-light-primary mt-0.5" aria-hidden="true">location_on</span>
+                <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">
+                  Bhimashankar - Manchar Rd, Dhondmal Shindewadi, Ghodegaon, Maharashtra 412408
+                </span>
+              </div>
+              <div class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-[20px] text-light-primary" aria-hidden="true">call</span>
+                <span class="font-body text-body-md text-light-on-surface tabular-nums" data-design-text-token="body-md">
+                  +91 94031 62333
+                </span>
+              </div>
+            </div>
+
+            <div class="pt-gutter-sm">
+              <a href="https://www.google.com/maps/search/?api=1&amp;query=Hotel+Sahyadri+Bhimashankar+Manchar+Rd+Dhondmal+Shindewadi+Ghodegaon+Maharashtra+412408" target="_blank" rel="noopener noreferrer" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">directions</span>
+                <span data-design-text-token="label-lg">Open in Google Maps</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7">
+            <div class="rounded-md overflow-hidden bg-light-surface-container-lowest border border-light-outline-variant shadow-sm">
+              <iframe title="Interactive Google Map of Hotel Sahyadri in Ghodegaon, Maharashtra" src="https://maps.google.com/maps?q=Hotel+Sahyadri,+Bhimashankar+-+Manchar+Rd,+Dhondmal+Shindewadi,+Ghodegaon,+Maharashtra+412408&amp;t=&amp;z=15&amp;ie=UTF8&amp;iwloc=&amp;output=embed" class="w-full h-80 md:h-96 border-0" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-light-inverse-surface text-light-inverse-on-surface border-t border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-gutter-xl grid grid-cols-1 md:grid-cols-3 gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-sm">
+          <span class="font-headline text-headline-md text-light-inverse-on-surface" data-design-text-token="headline-md">Hotel Sahyadri</span>
+          <p class="font-body text-body-md text-light-inverse-on-surface opacity-85 text-pretty" data-design-text-token="body-md">
+            Warm, spotless rooms for two on Bhimashankar – Manchar Road, Ghodegaon.
+          </p>
+        </div>
+
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-lg text-light-inverse-on-surface" data-design-text-token="label-lg">Address &amp; Hours</span>
+          <p class="font-body text-body-md text-light-inverse-on-surface opacity-85" data-design-text-token="body-md">
+            Bhimashankar - Manchar Rd, Dhondmal Shindewadi, Ghodegaon, Maharashtra 412408
+          </p>
+          <p class="font-body text-body-md text-light-inverse-on-surface opacity-85 tabular-nums" data-design-text-token="body-md">
+            Check-in: 12:00 PM · Check-out: 10:00 AM
+          </p>
+        </div>
+
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-lg text-light-inverse-on-surface" data-design-text-token="label-lg">Front Desk</span>
+          <p class="font-body text-body-md text-light-inverse-on-surface opacity-85 tabular-nums" data-design-text-token="body-md">
+            +91 94031 62333
+          </p>
+          <p class="font-body text-body-md text-light-inverse-on-surface opacity-85" data-design-text-token="body-md">
+            Ghodegaon, Pune District, Maharashtra
+          </p>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var roomSelect = document.getElementById('room-select');
+      var guestsSelect = document.getElementById('guests-select');
+      var nightsSelect = document.getElementById('nights-select');
+      var totalEl = document.getElementById('estimated-total');
+      var form = document.getElementById('stay-estimator-form');
+      var confirmation = document.getElementById('hold-confirmation');
+      var confirmationText = document.getElementById('hold-confirmation-text');
+      var reserveButtons = document.querySelectorAll('[data-select-room]');
+
+      function formatINR(amount) {
+        return '₹' + amount.toLocaleString('en-IN');
+      }
+
+      function updateEstimate(syncGuests) {
+        var selectedOpt = roomSelect.options[roomSelect.selectedIndex];
+        var fixedGuests = selectedOpt.getAttribute('data-fixed-guests');
+        if (syncGuests && fixedGuests) {
+          guestsSelect.value = fixedGuests;
+        }
+        var baseRate = parseInt(roomSelect.value, 10) || 2000;
+        var extraRate = parseInt(selectedOpt.getAttribute('data-extra'), 10);
+        if (isNaN(extraRate)) extraRate = 300;
+        var guests = parseInt(guestsSelect.value, 10) || 2;
+        var effectiveGuests = Math.min(4, Math.max(2, guests));
+        var nights = parseInt(nightsSelect.value, 10) || 2;
+        var nightlyRate = fixedGuests ? baseRate : baseRate + (effectiveGuests - 2) * extraRate;
+        totalEl.textContent = formatINR(nightlyRate * nights);
+      }
+
+      roomSelect.addEventListener('change', function () { updateEstimate(true); });
+      guestsSelect.addEventListener('change', function () { updateEstimate(false); });
+      nightsSelect.addEventListener('change', function () { updateEstimate(false); });
+
+      reserveButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var rate = btn.getAttribute('data-rate');
+          var guests = btn.getAttribute('data-guests');
+          roomSelect.value = rate;
+          if (guests) {
+            guestsSelect.value = guests;
+          } else if (parseInt(guestsSelect.value, 10) > 4) {
+            guestsSelect.value = '4';
+          }
+          updateEstimate(false);
+          document.getElementById('reserve').scrollIntoView({ behavior: 'smooth', block: 'center' });
+        });
+      });
+
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var selectedOption = roomSelect.options[roomSelect.selectedIndex].text.split('—')[0].trim();
+        var guests = parseInt(guestsSelect.value, 10) || 2;
+        var nights = parseInt(nightsSelect.value, 10) || 2;
+        var total = totalEl.textContent;
+        confirmationText.textContent = 'Request noted for ' + selectedOption + ' (' + guests + ' guests, ' + nights + ' night' + (nights > 1 ? 's' : '') + ', ' + total + ' total). Call +91 94031 62333 to confirm arrival time.';
+        confirmation.hidden = false;
+      });
+
+      updateEstimate();
+    })();
+  </script>
+
+
+</body></html>
